@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>NHHS ICT</title>
+  <meta name="description" content="Projects from the NHHS ICT department.">
+  <style>
+    :root {
+      --page: #d3d5d3; --card: #e3e5e3; --line: #a9adaa; --ink: #1a1c1c; --ink-soft: #454a48;
+      --barrel: #1d1f1f; --engraved: #eef0ee; --orange: #ffa23a; --orange-ink: #8a3d00;
+      --din: Bahnschrift, "DIN Alternate", "Roboto Condensed", "Arial Narrow", sans-serif;
+      --text: "Segoe UI Variable Text", "Segoe UI", system-ui, -apple-system, sans-serif;
+    }
+    * { box-sizing: border-box; }
+    html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
+    body { margin: 0; background: var(--page); color: var(--ink); font: 17px/1.55 var(--text); }
+    header { background: var(--barrel); color: var(--engraved); }
+    .wrap { max-width: 1000px; margin: 0 auto; padding: 0 28px; }
+    header .wrap { padding-top: 42px; padding-bottom: 38px; }
+    h1 { margin: 0; font: 600 40px/1.1 var(--din); }
+    header p { margin: 10px 0 0; color: #b9bfbc; max-width: 60ch; }
+    main .wrap { padding-top: 34px; padding-bottom: 56px; }
+    h2 { margin: 0 0 16px; font: 600 24px/1.2 var(--din); }
+    .projects { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(300px, 100%), 1fr)); gap: 20px; margin: 0; padding: 0; list-style: none; }
+    .projects a { display: block; height: 100%; padding: 20px 22px; background: var(--card); border: 1px solid var(--line); border-radius: 6px; color: inherit; text-decoration: none; }
+    .projects a:hover, .projects a:focus-visible { border-color: var(--orange-ink); box-shadow: inset 0 -4px var(--orange); outline: none; }
+    .projects h3 { margin: 0 0 6px; font: 600 22px/1.2 var(--din); }
+    .projects p { margin: 0 0 12px; color: var(--ink-soft); }
+    .projects .go { font: 600 16px/1.3 var(--din); color: var(--orange-ink); }
+    footer { color: var(--ink-soft); font-size: 14px; }
+    @media (max-width: 600px) { .wrap { padding: 0 16px; } h1 { font-size: 32px; } }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <h1>NHHS ICT</h1>
+      <p>Projects from the ICT department and its clubs. Choose one to open it.</p>
+    </div>
+  </header>
+  <main>
+    <div class="wrap">
+      <h2>Projects</h2>
+      <!-- To add a project: copy one <li> below and change the link, the name and the line about it. -->
+      <ul class="projects">
+        <li>
+          <a href="photo-lab/start.html">
+            <h3>Photo Lab</h3>
+            <p>Training for the photo team: practise school events on a simulated camera, learn the club’s cameras, and plan the photos for an event.</p>
+            <span class="go">Open Photo Lab →</span>
+          </a>
+        </li>
+      </ul>
+    </div>
+  </main>
+  <footer>
+    <div class="wrap"><p>Works on school iPads and computers.</p></div>
+  </footer>
+</body>
+</html>
